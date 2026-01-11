@@ -1,0 +1,38 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcworkspace
+!default.xcworkspace
+project.xcworkspace/
+xcshareddata/
+
+# Build
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# macOS
+.DS_Store
+*.swp
+*~.nib
+
+# App Packaging
+*.ipa
+*.app
+*.dSYM
+
+# Provisioning
+*.mobileprovision
+*.provisionprofile
